@@ -1,0 +1,8 @@
+{
+  "name": "Sunny Motors Limited (Lekki) — Authorized Mercedes-Benz Dealership",
+  "description": "Authorized Mercedes-Benz dealership in Lekki Phase 1, Lagos. Passenger cars, vans, genuine spare parts, after-sales service, and test drives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

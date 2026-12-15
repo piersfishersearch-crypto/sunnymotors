@@ -1,0 +1,82 @@
+export const BUSINESS = {
+  name: 'Sunny Motors Limited (Lekki)',
+  wordmark: 'SUNNY MOTORS',
+  wordmarkTag: 'LEKKI',
+  tagline: 'Authorized Mercedes-Benz dealership selling Mercedes-Benz passenger cars and vans in Lagos.',
+  address: '4 Otunba Adedoyin Ogungbe Cres, Lekki Phase One, Lagos',
+  shortAddress: '4 Otunba Adedoyin Ogungbe Crescent, Lekki Phase 1, Lagos',
+  city: 'Lagos',
+  country: 'Nigeria',
+  countryCode: 'NG',
+  phoneDisplay: '08084660259',
+  phoneHref: 'tel:+2348084660259',
+  phoneE164: '+2348084660259',
+  whatsappDisplay: '08084660259',
+  instagramHandle: '@sunnymotorss',
+  instagramFollowers: '8.8K+',
+  googleRating: 4.4,
+  googleReviewCount: 37,
+  hours: {
+    summary: 'Monday to Friday, 09:00 to 17:00',
+    weekdays: '09:00 – 17:00',
+    saturday: 'Closed',
+    sunday: 'Closed',
+    timeZone: 'Africa/Lagos',
+    openHour: 9,
+    closeHour: 17,
+    visitNote: 'Please call to confirm before visiting.',
+  },
+  weststar: {
+    name: 'Weststar Associates Limited',
+    role: 'Authorized General Distributor of Mercedes-Benz in Nigeria',
+    operatingSince: 'February 2008',
+    operatingYear: 2008,
+    scope:
+      'Responsible for sales and after-sales of Mercedes-Benz passenger cars, vans and minibuses, trucks, city and intercity buses, and genuine spare parts supply.',
+    network: [
+      {
+        name: 'Sunny Motors Limited',
+        cities: 'Lekki, Lagos',
+        isCurrent: true,
+        summary: 'Accredited dealership for Mercedes-Benz passenger cars, vans, and after-sales service in Lekki Phase 1.',
+      },
+      {
+        name: 'Barbedos Cars Limited',
+        cities: 'Abuja and Kaduna',
+        isCurrent: false,
+        summary: 'Accredited dealership serving Northern Nigeria from Abuja and Kaduna.',
+      },
+      {
+        name: 'M-B Automobile Services Limited',
+        cities: 'Lagos',
+        isCurrent: false,
+        summary: 'Accredited dealership and automotive service specialist in Lagos.',
+      },
+      {
+        name: 'Skymit Motors Limited',
+        cities: 'Lagos',
+        isCurrent: false,
+        summary: 'Accredited Mercedes-Benz dealership operating in Lagos.',
+      },
+      {
+        name: 'Tetralog Nigeria Limited',
+        cities: 'Enugu',
+        isCurrent: false,
+        summary: 'Accredited dealership serving Eastern Nigeria from Enugu.',
+      },
+    ],
+  },
+  // Show ONLY in a small note on the Contact page — never in header, hero, or footer.
+  olderDirectoryOffices: [
+    {
+      label: 'Head Office (older listing)',
+      address: '45 Alhaji Tokan Street, Alaka Estate, Western Avenue, Surulere, Lagos',
+      phones: ['0803 441 0068', '0805 800 2222', '0703 245 5979'],
+    },
+    {
+      label: 'Abuja Branch (older listing)',
+      address: '1481 Muhammadu Buhari Way, Garki, Abuja',
+      phones: [],
+    },
+  ],
+} as const;

@@ -1,0 +1,16 @@
+{
+  "name": "Sunny Motors Limited (Lekki)",
+  "short_name": "Sunny Motors",
+  "description": "Authorized Mercedes-Benz dealership in Lekki Phase 1, Lagos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06070A",
+  "theme_color": "#06070A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
